@@ -4,9 +4,9 @@ Passive ISA and PCI Probe Cards. (PCIe TBD)
 
 For use with Custom TLA Support Packages and DartFrogTek MICTOR38 adapters.
 
-https://github.com/DartFrogTek/TLA700-CustomSupportPackages
-https://github.com/DartFrogTek/Mictor38Pin_2_Breadboard
-https://github.com/DartFrogTek/TLA-700-ISA-PCI-Protocols
+* https://github.com/DartFrogTek/TLA700-CustomSupportPackages
+* https://github.com/DartFrogTek/Mictor38Pin_2_Breadboard
+* https://github.com/DartFrogTek/TLA-700-ISA-PCI-Protocols
 
 ## ISA16
 Requires Three MICTOR38
